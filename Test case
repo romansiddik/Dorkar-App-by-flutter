@@ -1,0 +1,90 @@
+________________________________________
+Login Page Test Cases (Dorkar_App)
+UI Testing
+1.	Verify that the Login page URL opens correctly.
+2.	Verify that all labels, buttons, links, input fields, and images are displayed.
+3.	Verify that all UI elements are clearly visible.
+4.	Verify that all UI elements are properly aligned.
+5.	Verify that there is no overlapping between UI elements.
+6.	Verify the size, color, font, and style of all buttons, links, and input fields.
+7.	Verify that the Facebook logo is displayed with the correct size, color, and position.
+8.	Verify that the Facebook tagline is displayed correctly.
+9.	Verify that placeholder text is displayed in all applicable input fields.
+10.	Verify that tooltips are displayed where applicable.
+11.	Verify that the Login page is responsive on different screen sizes.
+12.	Verify that the Login page functions correctly on different browsers (Chrome, Edge, Firefox, Safari).
+________________________________________
+Navigation Testing
+13.	Verify the navigation to the "Forgot Password?" page.
+14.	Verify the navigation to the "Create New Account" page.
+15.	Verify the navigation to the "Create a Page" page.
+16.	Verify that all footer links redirect to the correct pages.
+________________________________________
+Keyboard Testing
+17.	Verify that the user can log in by pressing the Enter key.
+18.	Verify that the Tab key moves focus to the next field correctly.
+19.	Verify that Shift + Tab moves focus to the previous field correctly.
+20.	Verify that keyboard navigation follows the correct tab order.
+________________________________________
+Input Field Testing
+21.	Verify that the user can enter a valid email address or phone number.
+22.	Verify that the user can enter a password.
+23.	Verify that the password is masked by default.
+24.	Verify that clicking the eye icon shows the password.
+25.	Verify that clicking the eye icon again hides the password.
+26.	Verify the minimum allowed character limit for the email/phone field.
+27.	Verify the maximum allowed character limit for the email/phone field.
+28.	Verify the minimum allowed character limit for the password field.
+29.	Verify the maximum allowed character limit for the password field.
+30.	Verify that leading and trailing spaces are handled correctly.
+________________________________________
+Functional Testing
+31.	Verify that the user cannot log in with both email and password left blank.
+32.	Verify that the appropriate error message is displayed when both fields are blank.
+33.	Verify that the user cannot log in with a blank email and a valid password.
+34.	Verify the error message for a blank email and a valid password.
+35.	Verify that the user cannot log in with a blank email and an invalid password.
+36.	Verify the error message for a blank email and an invalid password.
+37.	Verify that the user cannot log in with a valid email and a blank password.
+38.	Verify the error message for a valid email and a blank password.
+39.	Verify that the user cannot log in with an invalid email and a blank password.
+40.	Verify the error message for an invalid email and a blank password.
+41.	Verify that the user cannot log in with an invalid email and an invalid password.
+42.	Verify the error message for an invalid email and an invalid password.
+43.	Verify that the user cannot log in with an invalid email and a valid password.
+44.	Verify the error message for an invalid email and a valid password.
+45.	Verify that the user cannot log in with a valid email and an invalid password.
+46.	Verify the error message for a valid email and an invalid password.
+47.	Verify that the user can log in successfully with a valid email and a valid password.
+48.	Verify that the user is redirected to the Home page after successful login.
+________________________________________
+Password Policy Testing
+49.	Verify that the user cannot reuse a previously used password.
+50.	Verify that the user cannot use the username, email address, or phone number as the password.
+51.	Verify that the password meets the required password policy (uppercase, lowercase, number, special character, and minimum length).
+________________________________________
+Security Testing
+52.	Verify the maximum number of unsuccessful login attempts allowed.
+53.	Verify that the account is temporarily locked after multiple failed login attempts (if applicable).
+54.	Verify that Two-Factor Authentication (2FA/MFA) works correctly.
+55.	Verify that the login page uses HTTPS.
+56.	Verify that the password is not visible in the page source or URL.
+57.	Verify that SQL Injection is not possible through the login fields.
+58.	Verify that Cross-Site Scripting (XSS) is prevented in the input fields.
+________________________________________
+Session Testing
+59.	Verify that multiple active sessions are allowed or restricted according to the system requirements.
+60.	Verify that the session expires after a period of inactivity.
+61.	Verify that clicking the Logout button ends the session successfully.
+62.	Verify that the user cannot access protected pages after logout using the browser Back button.
+________________________________________
+Performance Testing
+63.	Verify that the Login page loads within the expected response time.
+64.	Verify that the login process completes within the acceptable response time.
+________________________________________
+Compatibility Testing
+65.	Verify that the Login page works correctly on desktop devices.
+66.	Verify that the Login page works correctly on mobile devices.
+67.	Verify that the Login page works correctly on tablets.
+________________________________________
+
